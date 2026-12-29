@@ -1,20 +1,45 @@
-# Nyxtone 0.4.1 for Windows x64
+```text
+  _   _            _
+ | \ | |_   ___  _| |_ ___  _ __   ___
+ |  \| | | | \ \/ / __/ _ \| '_ \ / _ \
+ | |\  | |_| |>  <| || (_) | | | |  __/
+ |_| \_|\__, /_/\_\\__\___/|_| |_|\___|
+        |___/
+```
 
-Own the night. Own your sound.
+**Own the night. Own your sound.**
 
-[Download the Windows installer](https://github.com/plazryx-exe/Nyxtone/releases/download/v0.4.1/Nyxtone-0.4.1-Windows-x64-Setup.exe) · [Latest release](https://github.com/plazryx-exe/Nyxtone/releases/latest)
+Play music stored on your device. No Nyxtone account, ads or telemetry.
 
-## What's new
+## Download Nyxtone
 
-- The played portion of the seek bar is one continuous wave. The straight track starts at the playhead.
-- Sound Atlas spreads songs farther apart and centers each cover over a larger wave pattern.
-- Camera moves are slower and smoother. Playback can start while the camera moves.
-- Optional Discord Rich Presence links the song title and Nyxtone artwork to the latest app release. Friends can also use the Download Nyxtone button.
+| Platform | Download | Requirements |
+| --- | --- | --- |
+| Android | [Android 1.0.0 · APK](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v1.0.0/Nyxtone-1.0.0-Android.apk) | Android 8.0 or newer |
+| Windows | [Windows 0.4.1 · Setup EXE](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v1.0.0/Nyxtone-0.4.1-Windows-x64-Setup.exe) | Windows x64 with Microsoft Edge WebView2 Runtime |
 
-## Installation
+[All releases](https://github.com/plazryx-exe/Nyxtone/releases) · Choose the APK or EXE for your device. The automatically generated source archives contain release notes only.
 
-Close any running copy of Nyxtone and run the setup file for your Windows account. Microsoft Edge WebView2 Runtime is required and is not bundled. The installer is unsigned, so Windows may show an unknown publisher warning.
+### Android 1.0.0
 
-Open Nyxtone and add a folder of your own music. Local playback works offline. Enabling Discord presence shares the track title, artist and elapsed time with Discord while you listen. The download links lead to the player. No music is included.
+Open the APK on your phone to install Nyxtone. Tap **+ Add music** and select local audio files. Search by filename, seek, repeat a track or control background playback from the media notification. Tap the planet logo to see the text art and version.
 
-This repository contains only release notes and Windows installers.
+The Android app requests **no internet permission**. It uses Android's file picker and media playback service. The release signature and packaged permissions were checked. Playback on a physical Android device hasn't been verified yet.
+
+If you installed the earlier 0.1.0 test APK, uninstall it first because its signing key differs. This clears Nyxtone's library selections. Your original music files stay on your device.
+
+### Windows 0.4.1
+
+This is the same Windows installer as [v0.4.1](https://github.com/plazryx-exe/Nyxtone/releases/tag/v0.4.1). Close Nyxtone before installing. Windows may display an unknown publisher warning because the installer is unsigned.
+
+Add a music folder and explore Sound Atlas or switch to list view. Windows includes a continuous waveform, smoother camera moves and optional Discord Rich Presence. Enabling it shares the title, artist and elapsed time with Discord while you listen.
+
+<details>
+<summary>Verify your download · SHA-256</summary>
+
+```text
+6e38948920d44f32d25a58ab889b621b384f39a75f751b3dc5c855b912e087d9  Nyxtone-1.0.0-Android.apk
+14ef1b5f940380ee1b98ab9028a4c10a3588bcd202690b450792ec745a556865  Nyxtone-0.4.1-Windows-x64-Setup.exe
+```
+
+</details>
