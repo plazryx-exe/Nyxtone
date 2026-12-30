@@ -15,18 +15,21 @@ Play music stored on your device. No Nyxtone account, ads or telemetry.
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Android | [Android 1.0.0 · APK](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v1.0.0/Nyxtone-1.0.0-Android.apk) | Android 8.0 or newer |
-| Windows | [Windows 0.4.1 · Setup EXE](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v1.0.0/Nyxtone-0.4.1-Windows-x64-Setup.exe) | Windows x64 with Microsoft Edge WebView2 Runtime |
+| Android | [Android 2.0.0 · APK](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v2.0.0/Nyxtone-2.0.0-Android-arm64.apk) | Android 8.0 or newer, ARM64 |
+| Windows | [Windows 0.4.1 · Setup EXE](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v2.0.0/Nyxtone-0.4.1-Windows-x64-Setup.exe) | Windows x64 with Microsoft Edge WebView2 Runtime |
 
 [All releases](https://github.com/plazryx-exe/Nyxtone/releases) · Choose the APK or EXE for your device. The automatically generated source archives contain release notes only.
 
-### Android 1.0.0
+### Android 2.0.0
 
-Open the APK on your phone to install Nyxtone. Tap **+ Add music** and select local audio files. Search by filename, seek, repeat a track or control background playback from the media notification. Tap the planet logo to see the text art and version.
+Use the APK on **ARM64 phones running Android 8.0 or newer**. Install directly over Android 1.0.0 or a signed 2.0 release candidate. Keep the existing app installed to preserve its data. The original 0.1.0 test APK used a different signing key.
 
-The Android app requests **no internet permission**. It uses Android's file picker and media playback service. The release signature and packaged permissions were checked. Playback on a physical Android device hasn't been verified yet.
+Tap **Add a music folder**, choose a folder and approve access. Nyxtone plays local music offline and requests **no internet permission**.
 
-If you installed the earlier 0.1.0 test APK, uninstall it first because its signing key differs. This clears Nyxtone's library selections. Your original music files stay on your device.
+- Explore Sound Atlas with pinch zoom, or search by song, artist and album.
+- Create playlists, import M3U files and rearrange the River queue.
+- Use background playback, lock screen controls and Quick Settings. Nyxtone supplies cover art and seek progress. Android controls how they appear.
+- Open the player for lyrics, a sleep timer and the equalizer. Audio effects depend on device support.
 
 ### Windows 0.4.1
 
@@ -38,7 +41,7 @@ Add a music folder and explore Sound Atlas or switch to list view. Windows inclu
 <summary>Verify your download · SHA-256</summary>
 
 ```text
-6e38948920d44f32d25a58ab889b621b384f39a75f751b3dc5c855b912e087d9  Nyxtone-1.0.0-Android.apk
+f494d3751edde2314a1249a1eade3a29c60322d9cea84e287776c4decf97455d  Nyxtone-2.0.0-Android-arm64.apk
 14ef1b5f940380ee1b98ab9028a4c10a3588bcd202690b450792ec745a556865  Nyxtone-0.4.1-Windows-x64-Setup.exe
 ```
 
