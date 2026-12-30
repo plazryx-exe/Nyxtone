@@ -15,14 +15,16 @@ Play music stored on your device. No Nyxtone account, ads or telemetry.
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Android | [Android 2.0.0 · APK](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v2.0.0/Nyxtone-2.0.0-Android-arm64.apk) | Android 8.0 or newer, ARM64 |
-| Windows | [Windows 0.4.1 · Setup EXE](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v2.0.0/Nyxtone-0.4.1-Windows-x64-Setup.exe) | Windows x64 with Microsoft Edge WebView2 Runtime |
+| Android | [Android 2.0.1 · APK](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v2.0.1/Nyxtone-2.0.1-Android-arm64.apk) | Android 8.0 or newer, ARM64 |
+| Windows | [Windows 0.4.1 · Setup EXE](https://github.com/plazryx-exe/Nyxtone/releases/download/android-v2.0.1/Nyxtone-0.4.1-Windows-x64-Setup.exe) | Windows x64 with Microsoft Edge WebView2 Runtime |
 
 [All releases](https://github.com/plazryx-exe/Nyxtone/releases) · Choose the APK or EXE for your device. The automatically generated source archives contain release notes only.
 
-### Android 2.0.0
+### Android 2.0.1
 
-Use the APK on **ARM64 phones running Android 8.0 or newer**. Install directly over Android 1.0.0 or a signed 2.0 release candidate. Keep the existing app installed to preserve its data. The original 0.1.0 test APK used a different signing key.
+Nyxtone now opens full screen with a dark background extending to the edges. Controls stay clear of the camera cutout. Swipe from the top or bottom edge to reveal Android's system bars.
+
+Use the APK on **ARM64 phones running Android 8.0 or newer**. Install directly over Nyxtone 2.0.0, 1.0.0 or a signed 2.0 release candidate. Keep the existing app installed to preserve its data. The original 0.1.0 test APK used a different signing key.
 
 Tap **Add a music folder**, choose a folder and approve access. Nyxtone plays local music offline and requests **no internet permission**.
 
@@ -41,7 +43,7 @@ Add a music folder and explore Sound Atlas or switch to list view. Windows inclu
 <summary>Verify your download · SHA-256</summary>
 
 ```text
-f494d3751edde2314a1249a1eade3a29c60322d9cea84e287776c4decf97455d  Nyxtone-2.0.0-Android-arm64.apk
+80f72ed2933552a24e861285de4bc436a34a5dd85ebdfe63c02694d51f2d91ad  Nyxtone-2.0.1-Android-arm64.apk
 14ef1b5f940380ee1b98ab9028a4c10a3588bcd202690b450792ec745a556865  Nyxtone-0.4.1-Windows-x64-Setup.exe
 ```
 
